@@ -1,6 +1,7 @@
 ### Node
 # Dependencies
 node_modules/
+test-results/
 
 # Logs
 *.log
