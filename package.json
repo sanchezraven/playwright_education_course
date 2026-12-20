@@ -1,0 +1,15 @@
+{
+  "name": "udemy-plawright",
+  "version": "1.0.0",
+  "description": "auto software testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.66.1",
+    "prettier": "^3.10.3"
+  }
+}
