@@ -14,3 +14,13 @@ test("Clicking on elements", async({page}) =>{
     const errorMessage = await page.locator(".validation-error")
     await expect(errorMessage).toContainText("Please enter an email address or username")
 })
+
+test("Inputs", async({page}) =>{
+    await page.goto("https://dribbble.com/tags/login-form")
+    await page.click('text=Log in')
+    await page.locator('input[name="login"]').fill("user")
+    await page.locator('button[type="submit"]').nth(1).click()
+
+    const errorMessage = await page.locator(".server-message")
+    await expect(errorMessage).toContainText("No account found with that username.")
+})
