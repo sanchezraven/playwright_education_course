@@ -24,3 +24,11 @@ test("Inputs", async({page}) =>{
     const errorMessage = await page.locator(".server-message")
     await expect(errorMessage).toContainText("No account found with that username.")
 })
+
+test("Assertions", async({page}) =>{
+    await page.goto("https://www.example.com")
+    await expect(page).toHaveTitle("Example Domain")
+
+    const svg = await page.locator("svg")
+    await expect(svg).toBeVisible()
+})
